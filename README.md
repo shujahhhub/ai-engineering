@@ -1,18 +1,22 @@
 # AI Engineering Roadmap
 
-Python learning exercises for the first five days of the AI engineering
-roadmap.
+Python learning exercises for the AI engineering roadmap.
 
 ## Repository structure
 
 ```text
 .
-└── week-01-python-fastapi/
-    ├── day-01-python-basics/
-    ├── day-02-python/
-    ├── day-03-python/
-    ├── day-04-fastapi/
-    └── day-05-fastapi/
+├── week-01-python-fastapi/
+│   ├── day-01-python-basics/
+│   ├── day-02-python/
+│   ├── day-03-python/
+│   ├── day-04-fastapi/
+│   └── day-05-fastapi/
+├── day-07-llm-apis/
+├── day-08-llm-apis/
+├── day-09-tool-calling/
+├── day-10-llm-apis/
+└── day-11-tool-calling/
 ```
 
 ### Day 1
@@ -85,6 +89,56 @@ Available endpoints:
 - `GET /prompts/{prompt_id}` returns one prompt by ID.
 
 Then open `http://127.0.0.1:8000/docs`.
+
+### Day 7
+
+LLM API basics with Ollama, streaming responses, structured JSON output,
+Pydantic validation, resume analysis, and tool-calling requests.
+
+Location: `day-07-llm-apis/`
+
+### Day 8
+
+Structured LLM output using JSON schemas and Pydantic, plus tool definitions
+and tool-call handling.
+
+Location: `day-08-llm-apis/`
+
+### Day 9
+
+Tool-calling exercises and supporting examples.
+
+Location: `day-09-tool-calling/`
+
+### Day 10
+
+Prompt engineering, model parameters, streaming, conversation history,
+resilient Ollama requests, structured output, and an interactive task
+assistant.
+
+Location: `day-10-llm-apis/`
+
+Run an example from the repository root:
+
+```powershell
+python .\day-10-llm-apis\prompt_engineering.py
+python .\day-10-llm-apis\resilient_client.py
+```
+
+### Day 11
+
+Python tool implementation and complete tool-calling workflows with Ollama.
+This includes a calculator, a tool registry, and an assistant that executes
+multiple tool calls.
+
+Location: `day-11-tool-calling/`
+
+Run an example from the repository root:
+
+```powershell
+python .\day-11-tool-calling\complete_tool_cycle.py
+python .\day-11-tool-calling\multi_tool_assistant.py
+```
 
 ## Notes
 
